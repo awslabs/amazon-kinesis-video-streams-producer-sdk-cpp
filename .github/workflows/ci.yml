@@ -330,8 +330,8 @@ jobs:
   # not follow a moving branch); the repository variable KVSC_AWS_LC_REF
   # overrides it. When the default pin moves to that producer-c release, replace
   # this SHA with the release tag (or drop the override and LOCAL_KVSC_PATH).
-  # The same SHA appears in every AWS-LC job here and in kvssink.yml,
-  # pqc-drift.yml and deps-latest.yml; keep them in sync.
+  # The same SHA appears in every AWS-LC job here and in kvssink.yml; keep them
+  # in sync.
   ubuntu-gcc-aws-lc:
     strategy:
       matrix:
